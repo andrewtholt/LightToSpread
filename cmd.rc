@@ -1,27 +1,43 @@
 #
-# Save Date:Tue Oct  1 14:40:23 2013
+# Save Date:Wed Dec  2 15:28:07 2026
 #
-# toSpread startup file.
+# newToSpread startup file.
 # Comments MUST be at the start of a line.
 # Any comments added will be lost.
 #
 ^set GET_FORMAT $K
-^lock START_FILE
+^set SET_FMT %s
+^set STALE_AFTER 600
+^set SERVER 4803@192.168.10.124
+^set IGN_GLOBAL false
+^set OWN_MESSAGES false
 ^set ADD_CR true
-^set SET_FORMAT $K $V
+^set SET_FORMAT $K
 ^set CLIENT cmd
 ^set MODE local
+^set ALTSERVER localhost:4803
 ^set APP_DIR 
-^set DEFAULT_GROUP global
+^set DEFAULT_GROUP testing
 ^lock DEFAULT_GROUP
+^set PROMPT newToSpread>
+^set AUTOPURGE false
 ^set DEBUG true
 ^lock DEBUG
-^set SAVE_ALLOWED true
-^set CMD_FORMAT ./log.sh $K $V
+^set COMMS_VARS false
+^set PASSTHROUGH true
+^set SAVE_ALLOWED false
+^set CMD_FORMAT ./log.sh
 ^set SPREAD_SERVER 4803
-^set INTERACTIVE false
+^set EXIT_COMMAND false
+^set ON_CHANGE 
+^lock ON_CHANGE
+^set INTERACTIVE true
 ^set TO_FORTH false
 ^set GROUP 
+^set CLEARDB false
+^set SHOW_SENDER false
 ^set AUTOCONNECT false
-^set ON_CONNECT 
 ^set EXIT_ALLOWED true
+^set ON_CONNECT CONNECTED
+^set REMOTE_CREATE false
+^lock REMOTE_CREATE
