@@ -27,7 +27,8 @@
 ^set INTERACTIVE false
 ^set GROUP testing
 ^set CLEARDB true
-^set SHOW_SENDER false
+^set SHOW_SENDER true
+^lock SHOW_SENDER
 ^set AUTOCONNECT true
 ^set ON_CONNECT CONNECTED
 ^set REMOTE_CREATE false

@@ -35,7 +35,8 @@
 ^set TO_FORTH false
 ^set GROUP 
 ^set CLEARDB false
-^set SHOW_SENDER false
+^set SHOW_SENDER true
+^lock SHOW_SENDER
 ^set AUTOCONNECT false
 ^set EXIT_ALLOWED true
 ^set ON_CONNECT CONNECTED

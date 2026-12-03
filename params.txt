@@ -81,7 +81,7 @@ Notes:
 
 Name:	DATABASE
 Description:
-    Path the the cache database.
+    Path to the cache database.
 Values:
     e.g. /var/tmp/andrewh.db 
 Notes:
