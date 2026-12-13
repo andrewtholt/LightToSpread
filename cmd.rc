@@ -32,7 +32,6 @@
 ^set ON_CHANGE 
 ^lock ON_CHANGE
 ^set INTERACTIVE true
-^set TO_FORTH false
 ^set GROUP 
 ^set CLEARDB false
 ^set SHOW_SENDER true
